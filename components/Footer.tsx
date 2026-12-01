@@ -1,4 +1,5 @@
-// components/Footer.tsx
+"use client"; // <--- This fixes the new Date() error!
+
 import { organizationInfo } from "@/lib/data";
 import { Phone, Mail, MapPin } from "lucide-react";
 
