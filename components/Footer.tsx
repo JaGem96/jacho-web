@@ -1,9 +1,17 @@
-"use client"; // <--- This fixes the new Date() error!
+"use client";
 
+import { useState, useEffect } from "react";
 import { organizationInfo } from "@/lib/data";
 import { Phone, Mail, MapPin } from "lucide-react";
 
 export default function Footer() {
+  // Use state and useEffect to safely get the year on the client side
+  const [year, setYear] = useState(2026); 
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
+
   return (
     <footer className="bg-gray-900 text-gray-300 py-12 px-4">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -24,7 +32,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="max-w-7xl mx-auto border-t border-gray-700 mt-8 pt-8 text-center text-sm">
-        © {new Date().getFullYear()} Janpal Community Healthcare Outreach Organization. Registered CBO in Kenya.
+        © {year} Janpal Community Healthcare Outreach Organization. Registered CBO in Kenya.
       </div>
     </footer>
   );
