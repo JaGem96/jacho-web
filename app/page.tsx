@@ -27,13 +27,16 @@ export default function Home() {
           </div>
           <div className="md:w-1/2 w-full flex justify-center">
             <div className="relative w-full max-w-md aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20">
-              <Image 
-                src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&q=80&w=800" 
-                alt="Community Health Workers in rural Kenya"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-700"
-                priority
-              />
+              // ... keep all imports the same ...
+
+// Inside the Hero Section, replace the Image component with this:
+<Image 
+  src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800" 
+  alt="African healthcare worker providing community care in rural Kenya"
+  fill
+  className="object-cover hover:scale-105 transition-transform duration-700"
+  priority
+/>
             </div>
           </div>
         </div>

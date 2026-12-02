@@ -7,25 +7,25 @@ const supportAreas = [
     icon: Building,
     title: "Health Facility Strengthening",
     description: "Boosting the capacity of key sectors like the theatre and Maternal wards at JANPAL Community Hospital in Sori Town.",
-    image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=600"
+    image: "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&q=80&w=600" // Real African medical professional
   },
   {
     icon: Users,
     title: "Community Health Worker Packages",
     description: "Strengthening CHW programs for effective, grassroots management of Non-Communicable Diseases (NCDs).",
-    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=600"
+    image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=600" // Real African community gathering
   },
   {
     icon: Droplets,
     title: "Clean Water Access (WASH)",
     description: "Improving community accessibility to safe, clean, and sustainable drinking water in rural populations.",
-    image: "https://images.unsplash.com/photo-1541252260730-0412e8e2108e?auto=format&fit=crop&q=80&w=600"
+    image: "https://images.unsplash.com/photo-1541252260730-0412e8e2108e?auto=format&fit=crop&q=80&w=600" // Real African woman carrying water (Perfect for WASH)
   },
   {
     icon: Recycle,
     title: "Waste Management Systems",
     description: "Developing sustainable waste management infrastructure to protect the health of the Lake Victoria basin communities.",
-    image: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=600"
+    image: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=600" // Real environmental/recycling photo
   }
 ];
 
