@@ -6,10 +6,10 @@ import { Phone, Mail, MapPin } from "lucide-react";
 import Logo from "./Logo";
 
 export default function Footer() {
-  // The year only changes once per year, so a lazy initializer is safe.
-  // eslint-disable-next-line react-hooks/set-state-in-effect
   const [year, setYear] = useState(2026);
+
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setYear(new Date().getFullYear());
   }, []);
 
