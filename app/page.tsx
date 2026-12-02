@@ -1,13 +1,13 @@
 import Link from "next/link";
 import Image from "next/image";
 import { programmes, organizationInfo } from "@/lib/data";
-import { ArrowRight, Activity } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default function Home() {
   return (
     <>
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-teal-800 to-blue-900 text-white py-20 px-4">
+      <section className="bg-linear-to-br from-teal-800 to-blue-900 text-white py-20 px-4">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
           <div className="md:w-1/2 space-y-6">
             <h1 className="text-4xl md:text-5xl font-bold leading-tight">
@@ -26,17 +26,14 @@ export default function Home() {
             </div>
           </div>
           <div className="md:w-1/2 w-full flex justify-center">
-            <div className="relative w-full max-w-md aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20">
-              // ... keep all imports the same ...
-
-// Inside the Hero Section, replace the Image component with this:
-<Image 
-  src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800" 
-  alt="African healthcare worker providing community care in rural Kenya"
-  fill
-  className="object-cover hover:scale-105 transition-transform duration-700"
-  priority
-/>
+            <div className="relative w-full max-w-md aspect-4/3 rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20">
+              <Image 
+                src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800" 
+                alt="African healthcare worker providing community care in rural Kenya"
+                fill
+                className="object-cover hover:scale-105 transition-transform duration-700"
+                priority
+              />
             </div>
           </div>
         </div>
@@ -49,7 +46,7 @@ export default function Home() {
           {programmes.map((prog, index) => (
             <div key={index} className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-gray-100 flex flex-col">
               <h3 className="text-xl font-bold text-teal-800 mb-3">{prog.title}</h3>
-              <p className="text-gray-600 leading-relaxed flex-grow">{prog.description}</p>
+              <p className="text-gray-600 leading-relaxed grow">{prog.description}</p>
             </div>
           ))}
         </div>

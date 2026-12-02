@@ -1,12 +1,17 @@
 "use client";
+
 import { useState, useEffect } from "react";
 import { organizationInfo } from "@/lib/data";
 import { Phone, Mail, MapPin } from "lucide-react";
 import Logo from "./Logo";
 
 export default function Footer() {
+  // The year only changes once per year, so a lazy initializer is safe.
+  // eslint-disable-next-line react-hooks/set-state-in-effect
   const [year, setYear] = useState(2026);
-  useEffect(() => { setYear(new Date().getFullYear()); }, []);
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
 
   return (
     <footer className="bg-teal-900 text-teal-50 py-16 px-4">
@@ -17,11 +22,11 @@ export default function Footer() {
             <Logo className="w-10 h-10" />
             <h3 className="text-white text-2xl font-bold">JACHO</h3>
           </div>
-          <p className="text-teal-200 text-sm leading-relaxed italic">"{organizationInfo.vision}"</p>
+          <p className="text-teal-200 text-sm leading-relaxed italic">&ldquo;{organizationInfo.vision}&rdquo;</p>
           <p className="text-teal-300 text-xs mt-4">Registered CBO with the Dept. of Gender and Social Protection, Nyatike Sub County, Migori County.</p>
         </div>
 
-        {/* Contact Info - Highly Visible */}
+        {/* Contact Info */}
         <div>
           <h4 className="text-white font-bold text-lg mb-6 border-b border-teal-700 pb-2">Contact Exec. Director</h4>
           <div className="space-y-4">
@@ -55,7 +60,7 @@ export default function Footer() {
       </div>
       
       <div className="max-w-7xl mx-auto border-t border-teal-800 mt-12 pt-8 text-center text-sm text-teal-400">
-        © {year} Janpal Community Healthcare Outreach Organization. All Rights Reserved.
+        &copy; {year} Janpal Community Healthcare Outreach Organization. All Rights Reserved.
       </div>
     </footer>
   );

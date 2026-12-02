@@ -1,4 +1,3 @@
-// app/programmes/page.tsx
 import { 
   Baby, Bug, Droplets, GraduationCap, Brain, Stethoscope 
 } from "lucide-react";
@@ -46,7 +45,7 @@ export default function ProgrammesPage() {
   return (
     <div className="bg-gray-50 min-h-screen">
       {/* Header */}
-      <section className="bg-gradient-to-r from-teal-700 to-blue-800 text-white py-16 px-4 text-center">
+      <section className="bg-linear-to-r from-teal-700 to-blue-800 text-white py-16 px-4 text-center">
         <h1 className="text-4xl md:text-5xl font-bold mb-4">Our Programmes</h1>
         <p className="text-xl text-teal-100 max-w-3xl mx-auto">
           Comprehensive, grassroots interventions designed to improve local health outcomes and foster community resilience.
