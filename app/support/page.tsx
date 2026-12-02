@@ -7,32 +7,40 @@ const supportAreas = [
     icon: Building,
     title: "Health Facility Strengthening",
     description: "Boosting the capacity of key sectors like the theatre and Maternal wards at JANPAL Community Hospital in Sori Town.",
-    image: "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&q=80&w=600"
+    // Real photo: Black doctor consulting a Black patient in a clinic
+    image: "https://images.pexels.com/photos/6303645/pexels-photo-6303645.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "African doctor reviewing diagnosis with a patient at a clinic",
   },
   {
     icon: Users,
     title: "Community Health Worker Packages",
     description: "Strengthening CHW programs for effective, grassroots management of Non-Communicable Diseases (NCDs).",
-    image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=600"
+    // Real photo: group of Black children in an African village
+    image: "https://images.pexels.com/photos/17844227/pexels-photo-17844227.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Smiling African children in a rural village community",
   },
   {
     icon: Droplets,
     title: "Clean Water Access (WASH)",
     description: "Improving community accessibility to safe, clean, and sustainable drinking water in rural populations.",
-    image: "https://images.unsplash.com/photo-1541252260730-0412e8e2108e?auto=format&fit=crop&q=80&w=600"
+    // Real photo: African woman carrying water containers (FIXES the broken image)
+    image: "https://images.pexels.com/photos/30370976/pexels-photo-30370976.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "African woman carrying water containers in a rural village",
   },
   {
     icon: Recycle,
     title: "Waste Management Systems",
     description: "Developing sustainable waste management infrastructure to protect the health of the Lake Victoria basin communities.",
-    image: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=600"
-  }
+    // Kept as-is per your request (colorful recycling bins)
+    image: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=600",
+    alt: "Colorful recycling and waste bins for community sanitation",
+  },
 ];
 
 export default function SupportPage() {
   return (
     <div className="py-16 px-4 max-w-7xl mx-auto space-y-20">
-      
+
       {/* Hero Header */}
       <div className="text-center space-y-6">
         <h1 className="text-4xl md:text-5xl font-bold text-teal-800">Support Our Mission</h1>
@@ -50,9 +58,9 @@ export default function SupportPage() {
             return (
               <div key={index} className="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col md:flex-row">
                 <div className="md:w-2/5 relative h-48 md:h-auto">
-                  <Image 
-                    src={area.image} 
-                    alt={area.title}
+                  <Image
+                    src={area.image}
+                    alt={area.alt}
                     fill
                     className="object-cover"
                   />
@@ -81,7 +89,7 @@ export default function SupportPage() {
             Whether you are an individual donor, a corporate sponsor, or an NGO looking to collaborate, we welcome partnerships that expand our fundraising scopes and amplify our impact.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4 pt-4">
-            <a 
+            <a
               href={`mailto:Janpalcommunity@gmail.com?subject=Partnership%20and%20Support%20Inquiry`}
               className="bg-white text-teal-800 font-bold px-8 py-4 rounded-lg hover:bg-gray-100 hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2"
             >
